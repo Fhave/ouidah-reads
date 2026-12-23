@@ -4,5 +4,6 @@ from library import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/books', views.book_list)
+    path('api/books', views.book_list),
+    path('api/books/borrow', views.borrow_book)
 ]
